@@ -1,0 +1,743 @@
+{
+  "startedAt": "2026-12-19T00:19:17.392Z",
+  "finishedAt": "2026-12-19T00:19:36.342Z",
+  "durationMs": 18950,
+  "mode": "full-sitemap",
+  "guideVersion": "289569cf3dd2",
+  "sitemaps": {
+    "urls": [
+      "https://www.skills.sh/sitemap-skills-1.xml",
+      "https://www.skills.sh/sitemap-skills-2.xml"
+    ],
+    "listedSkills": 20000,
+    "includedSkills": 20000,
+    "limit": null
+  },
+  "details": {
+    "listed": 20000,
+    "freshCache": 19945,
+    "fetched": 1,
+    "retried": 0,
+    "staleFallback": 0,
+    "unavailable": 54,
+    "failed": [
+      {
+        "id": "api/git/vip-test-executor",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/vip-test-plan",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/mws-shared",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/vip-knowledge-inject",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/fireworks-tech-graph",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "atl-paas/net/pr-risk-assessment",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/vercel-plugin/eve",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/drawio",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/vercel-plugin/cdn-caching",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "affaan-m/ecc/claude-api",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/ai/capture-api-response-test-fixture",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/git-commit",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/eve/technical-writing",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/test-quality-metrics",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/ai/add-provider-package",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "scm/aien/frost-code-review",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/ai/adr-skill",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "gitlab-org/ai/glab",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/ai/list-npm-package-content",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/mosaic-translation",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/csharp-unit-tests",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/extension-development",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/v2-rest-api-frontend",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/device-xml-generator",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/typescript-unit-tests",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/react-best-practices",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/csharp-integration-tests",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/composition-patterns",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/mosaic-backend-patterns",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/mosaic-frontend-patterns",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/skill-creator",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/agent-memory",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "moxa/sw/bdd-feature-generator",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-ai-testcase-runner",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "affaan-m/ecc/frontend-design",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-knowledge",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-testcase-generate",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-tools",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/eve/gh-pr-description",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-execute",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-analyze",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/preview-design-doc",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/vip-code-review",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/generate-design-doc",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/v2-rest-api-backend",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/etest-design",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/ai/develop-ai-functions-example",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "gitlab-org/ai/commit-messages",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "vercel/chat/add-adapter",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "mosaic/ai/csharp-xml-docs",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "gitlab-org/ai/mr-review",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "api/git/vip-test-bind",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "sickn33/agentic-awesome-skills/agent-memory-mcp",
+        "error": "Skill page is not available."
+      },
+      {
+        "id": "gitlab-org/ai/gitlab-babysit-mr",
+        "error": "Skill page is not available."
+      }
+    ],
+    "concurrency": 12,
+    "cacheHours": 24,
+    "unavailableIds": [
+      "vercel/chat/add-adapter",
+      "vercel/ai/add-provider-package",
+      "vercel/ai/adr-skill",
+      "api/git/agent-memory",
+      "sickn33/agentic-awesome-skills/agent-memory-mcp",
+      "moxa/sw/bdd-feature-generator",
+      "vercel/ai/capture-api-response-test-fixture",
+      "vercel/vercel-plugin/cdn-caching",
+      "affaan-m/ecc/claude-api",
+      "gitlab-org/ai/commit-messages",
+      "mosaic/ai/composition-patterns",
+      "mosaic/ai/csharp-integration-tests",
+      "mosaic/ai/csharp-unit-tests",
+      "mosaic/ai/csharp-xml-docs",
+      "vercel/ai/develop-ai-functions-example",
+      "mosaic/ai/device-xml-generator",
+      "api/git/drawio",
+      "api/git/etest-ai-testcase-runner",
+      "api/git/etest-analyze",
+      "api/git/etest-design",
+      "api/git/etest-execute",
+      "api/git/etest-knowledge",
+      "api/git/etest-testcase-generate",
+      "api/git/etest-tools",
+      "vercel/vercel-plugin/eve",
+      "mosaic/ai/extension-development",
+      "api/git/fireworks-tech-graph",
+      "affaan-m/ecc/frontend-design",
+      "scm/aien/frost-code-review",
+      "api/git/generate-design-doc",
+      "vercel/eve/gh-pr-description",
+      "mosaic/ai/git-commit",
+      "gitlab-org/ai/gitlab-babysit-mr",
+      "gitlab-org/ai/glab",
+      "vercel/ai/list-npm-package-content",
+      "mosaic/ai/mosaic-backend-patterns",
+      "mosaic/ai/mosaic-frontend-patterns",
+      "mosaic/ai/mosaic-translation",
+      "gitlab-org/ai/mr-review",
+      "api/git/mws-shared",
+      "atl-paas/net/pr-risk-assessment",
+      "api/git/preview-design-doc",
+      "mosaic/ai/react-best-practices",
+      "mosaic/ai/skill-creator",
+      "vercel/eve/technical-writing",
+      "mosaic/ai/test-quality-metrics",
+      "mosaic/ai/typescript-unit-tests",
+      "mosaic/ai/v2-rest-api-backend",
+      "mosaic/ai/v2-rest-api-frontend",
+      "api/git/vip-code-review",
+      "api/git/vip-knowledge-inject",
+      "api/git/vip-test-bind",
+      "api/git/vip-test-executor",
+      "api/git/vip-test-plan"
+    ]
+  },
+  "github": {
+    "repositoriesConsidered": 48,
+    "rateLimit": {
+      "requestsMade": 0,
+      "budget": 50,
+      "limited": false,
+      "reason": null,
+      "resetAt": null,
+      "cacheHits": 48,
+      "staleCacheUses": 0
+    },
+    "accounting": {
+      "github": 0,
+      "cached": 48,
+      "staleCache": 0,
+      "unavailable": 0
+    },
+    "repositories": [
+      {
+        "source": "mattpocock/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "microsoft/azure-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "heygen-com/hyperframes",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "larksuite/cli",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "prime-skills/runcomfy-agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "remotion-dev/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "coreyhaines31/marketingskills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "101-skills/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "leonxlnx/taste-skill",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "juliusbrussee/caveman",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "magentosh/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "qu-skills/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "skills-shell/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "emilkowalski/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "beltsh/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "vercel-labs/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "lllllllama/rigorpilot-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "gencraft-labs/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "google/agents-cli",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "prisma/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "obra/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "anthropics/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "bankai-skills/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "vercel-labs/agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "googleworkspace/cli",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "its-a-skill-issue/superpowers",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "wshobson/agents",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "cloudflare/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "affaan-m/ecc",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "firebase/agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "github/awesome-copilot",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "convex/agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "addyosmani/agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "flowkit-labs/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "vercel-labs/agent-browser",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "designed-by-ai/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "higgsfield-ai/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "pbakaus/impeccable",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "gamedev-skills/awesome-gamedev-agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "samber/cc-skills-golang",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "nomadamas/k-skill",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "google/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "backnotprop/pstack",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "expo/skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "bmad-code-org/bmad-method",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "stablyai/orca",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "neondatabase/agent-skills",
+        "freshness": "fresh-cache"
+      },
+      {
+        "source": "autonnel/autonnel-skills",
+        "freshness": "fresh-cache"
+      }
+    ]
+  },
+  "skipped": [
+    {
+      "id": "api/git/vip-test-executor",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/vip-test-plan",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/mws-shared",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/vip-knowledge-inject",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/fireworks-tech-graph",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "atl-paas/net/pr-risk-assessment",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/vercel-plugin/eve",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/drawio",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/vercel-plugin/cdn-caching",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "affaan-m/ecc/claude-api",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/ai/capture-api-response-test-fixture",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/git-commit",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/eve/technical-writing",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/test-quality-metrics",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/ai/add-provider-package",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "scm/aien/frost-code-review",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/ai/adr-skill",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "gitlab-org/ai/glab",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/ai/list-npm-package-content",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/mosaic-translation",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/csharp-unit-tests",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/extension-development",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/v2-rest-api-frontend",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/device-xml-generator",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/typescript-unit-tests",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/react-best-practices",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/csharp-integration-tests",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/composition-patterns",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/mosaic-backend-patterns",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/mosaic-frontend-patterns",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/skill-creator",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/agent-memory",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "moxa/sw/bdd-feature-generator",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-ai-testcase-runner",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "affaan-m/ecc/frontend-design",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-knowledge",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-testcase-generate",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-tools",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/eve/gh-pr-description",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-execute",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-analyze",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/preview-design-doc",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/vip-code-review",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/generate-design-doc",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/v2-rest-api-backend",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/etest-design",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/ai/develop-ai-functions-example",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "gitlab-org/ai/commit-messages",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "vercel/chat/add-adapter",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "mosaic/ai/csharp-xml-docs",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "gitlab-org/ai/mr-review",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "api/git/vip-test-bind",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/agent-memory-mcp",
+      "error": "Skill page is not available."
+    },
+    {
+      "id": "gitlab-org/ai/gitlab-babysit-mr",
+      "error": "Skill page is not available."
+    }
+  ],
+  "warnings": [
+    "54 listed skill(s) had unavailable detail data and are included with limited metadata; see ingest-report.json."
+  ],
+  "counts": {
+    "skills": 20000,
+    "repositories": 2246,
+    "owners": 1818,
+    "categories": 9,
+    "tags": 60,
+    "withDetails": 19946,
+    "withGuide": 19078,
+    "withGithubMetadata": 2424
+  }
+}

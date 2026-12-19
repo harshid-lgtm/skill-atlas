@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.taste-skill/
+artifacts/
+data/cache/
+playwright-report/
+test-results/
+.DS_Store
