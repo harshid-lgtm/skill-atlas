@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { catalog } from '../data/catalog';
+import { assetUrl } from './app-base';
 import { guideBucket } from './catalog';
 import { readGzipJson } from './gzip';
 
@@ -35,7 +36,7 @@ export function useGuide(skillId: string | null) {
     const version = encodeURIComponent(catalog.meta.guideVersion);
     const revision = encodeURIComponent(catalog.meta.generatedAt);
     const bucket = guideBucket(skillId);
-    fetch(`/guides/${version}/${bucket}.jsonz?v=${revision}`, { signal: controller.signal })
+    fetch(assetUrl(`guides/${version}/${bucket}.jsonz?v=${revision}`), { signal: controller.signal })
       .then(async (response) => {
         if (!response.ok) throw new Error(`Guide request failed (${response.status})`);
         const payload = await readGzipJson(response);

@@ -1,5 +1,6 @@
 import type { Catalog, CatalogMeta, SkillSummary } from '../types';
 import { createCatalogSearch } from '../lib/catalog';
+import { assetUrl } from '../lib/app-base';
 import { readGzipJson } from '../lib/gzip';
 
 const EMPTY_META: CatalogMeta = {
@@ -50,7 +51,7 @@ function isCatalog(value: unknown): value is Catalog {
 }
 
 export async function loadCatalog(): Promise<void> {
-  const response = await fetch('/catalog-index.jsonz', { cache: 'no-store' });
+  const response = await fetch(assetUrl('catalog-index.jsonz'), { cache: 'no-store' });
   if (!response.ok) throw new Error(`Catalog request failed (${response.status}).`);
   const payload = await readGzipJson(response);
   if (!isCatalog(payload)) throw new Error('Catalog file was not in the expected format.');

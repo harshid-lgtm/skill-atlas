@@ -6,7 +6,7 @@
   "description": "A searchable field guide to real agent skills from the skills.sh ecosystem.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/postbuild-pages.mjs",
     "preview": "vite preview",
     "ingest": "node scripts/ingest.ts",
     "test": "node tests/run.ts",

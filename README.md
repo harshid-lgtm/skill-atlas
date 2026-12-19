@@ -2,6 +2,9 @@
 
 A searchable field guide to **every skill listed on [skills.sh](https://www.skills.sh/)**. Search by the job you need done, browse territories, read a skill's guide, save candidates, and leave with a copy-ready `npx skills` command.
 
+**Live site:** [harshid-lgtm.github.io/skill-atlas](https://harshid-lgtm.github.io/skill-atlas/)  
+**GitHub repository:** [harshid-lgtm/skill-atlas](https://github.com/harshid-lgtm/skill-atlas)
+
 ![Skill Atlas catalog on desktop](docs/screenshots/desktop-home.png)
 
 The current bundled snapshot covers **20,000 of 20,000 sitemap-listed skills** across **2,246 repositories** and **1,818 owners**:
@@ -35,6 +38,31 @@ Production build:
 npm run build
 npm run preview      # http://127.0.0.1:4173
 ```
+
+The local build serves from `/`. The GitHub Pages project-site build uses the same app with `VITE_BASE_PATH=/skill-atlas/`, so links, assets, the catalog index, and lazy guide shards all resolve under the repository page:
+
+```bash
+VITE_BASE_PATH=/skill-atlas/ npm run build
+VITE_BASE_PATH=/skill-atlas/ npm run preview   # http://127.0.0.1:4173/skill-atlas/
+```
+
+## Live on GitHub Pages
+
+The site is deployed at **[https://harshid-lgtm.github.io/skill-atlas/](https://harshid-lgtm.github.io/skill-atlas/)**. Every push to `main` (and manual workflow dispatch) runs [the Pages workflow](.github/workflows/deploy-pages.yml):
+
+1. Checkout `main`, install Node 24, and run `npm ci --ignore-scripts`.
+2. Run `npm test` against the committed 20k catalog.
+3. Run `VITE_BASE_PATH=/skill-atlas/ npm run build`.
+4. Upload `dist/` with `actions/upload-pages-artifact` and deploy it to the `github-pages` environment with `actions/deploy-pages`.
+
+The workflow has only `contents: read`, `pages: write`, and `id-token: write`, and uses the repository's GitHub Pages “GitHub Actions” build type.
+
+Project-site details:
+
+- `src/lib/app-base.ts` derives `BASE_PATH` and the React Router basename from Vite's `BASE_URL`; the catalog index and guide loader use the same base-aware `assetUrl()` helper.
+- `scripts/postbuild-pages.mjs` checks that the built HTML references its JavaScript under the configured base, copies `index.html` to `404.html` for direct-link fallback on Pages, and writes `.nojekyll`.
+- GitHub Pages serves `404.html` for a URL such as `/skill-atlas/skills/anthropics/skills/frontend-design`; the client router then reads the path and renders that skill guide.
+- Local `npm run dev`, `npm run preview`, `npm test`, E2E, and axe still default to `/`. Set `VITE_BASE_PATH` only when building/previewing the GitHub Pages base.
 
 The upstream CLI is pinned exactly in `devDependencies` as `skills@1.11.0`, so `npx skills --version` works inside this project. The inspected source is [vercel-labs/skills](https://github.com/vercel-labs/skills) at commit `97dc068369c333513f644050f39315cb745d73d4`.
 
@@ -212,7 +240,7 @@ skill-atlas/
 
 Stack: Vite 8, React 19, TypeScript, React Router, MiniSearch, react-markdown + remark-gfm, lucide-react, IBM Plex Sans/Mono bundled locally with `@fontsource`. Ingestion adds Turndown. Cheerio, yaml, and tar-stream remain as dev-only helpers/tests for earlier seed/archive parsing (the full catalog no longer downloads repository tarballs). Playwright-core, axe-core, and the upstream CLI are dev/verification tools.
 
-Routes are client-side at `/`, `/skills/<owner>/<repo>/<skill>`, and `*`. Vite preview already serves the SPA fallback for direct URLs. If you deploy `dist/` to another static host, configure that host to rewrite unknown paths to `index.html`.
+Routes are client-side at `/`, `/skills/<owner>/<repo>/<skill>`, and `*`. Vite preview already serves the SPA fallback for direct URLs. On GitHub Pages the project base is `/skill-atlas/`; `scripts/postbuild-pages.mjs` writes `404.html` and `.nojekyll`, and `.github/workflows/deploy-pages.yml` builds and deploys on every push to `main`. For another static host, configure matching `VITE_BASE_PATH` and unknown-path rewrites or 404 fallback to `index.html`.
 
 ## Verification
 
@@ -266,7 +294,7 @@ The last command was run in a throwaway workspace directory and wrote `.agents/s
 - **Full data is much larger than the earlier sample.** The index is 4.8 MB gzipped (24.6 MB raw), guide shards total about 74 MB gzipped, and first render builds the MiniSearch index in the browser; local headless boot to rows was about 3.0 s. Details and search remain fully local after load.
 - **Local-only personalization.** Favorites and theme live in `localStorage`; there are no accounts or sync. Clearing site data clears favorites.
 - **Live upstream pages can change.** The skills.sh HTML, JSON-LD, and flight formats are parsed from public pages. If markup changes affect a slice, the publish guard stops a collapsed snapshot; pages that still fail are marked unavailable or skipped by the report rather than invented. Relative guide links with an unknown repository path go to the repository root.
-- **Static hosting needs SPA fallback.** Local `npm run dev` and `npm run preview` work out of the box; external hosting requires rewrite rules for `/skills/*`.
+- **Static hosting needs SPA fallback.** Local `npm run dev` and `npm run preview` default to the root. GitHub Pages works through the included workflow, `/skill-atlas/` base, and `404.html` copy of the SPA shell. Another host needs the matching base and rewrite/404 rules for `/skills/*`.
 
 ## Ideas deliberately left out
 

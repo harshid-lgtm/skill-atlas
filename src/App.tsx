@@ -4,6 +4,7 @@ import { AppProvider } from './app-context';
 import { AppShell } from './components/AppShell';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { ROUTER_BASENAME } from './lib/app-base';
 
 const CatalogPage = lazy(() => import('./pages/CatalogPage').then((module) => ({ default: module.CatalogPage })));
 const SkillDetailPage = lazy(() => import('./pages/SkillDetailPage').then((module) => ({ default: module.SkillDetailPage })));
@@ -19,7 +20,7 @@ function ScrollToTop() {
 export default function App() {
   return (
     <ErrorBoundary>
-      <BrowserRouter>
+      <BrowserRouter basename={ROUTER_BASENAME}>
         <AppProvider>
           <ScrollToTop />
           <Routes>
