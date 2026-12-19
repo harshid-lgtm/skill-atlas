@@ -38,3 +38,14 @@ New goal: the catalog denominator is the skills.sh skill sitemap, not a 180-cand
 5. **Document and review.** Update README/DESIGN/PLAN/ledger with the full source, exact counts, cache/retry behavior, coverage reconciliation and new limits; run a fresh-context review and final verification.
    - Check: fresh review has no blocking findings; coverage reconciliation is 100% of the live sitemap for the recorded refresh.
    - Status: docs updated (README, DESIGN, PLAN, ledger); live `npm run verify:coverage` says 20,000 in catalog / 20,000 listed across 2 skill sitemaps, 0 missing, 0 extra. Fresh-context review found two blocking issues: a valid 3.29 MB detail page was refused by the 3 MiB guard, and `--limit` could publish a smaller snapshot and drop prior-only metadata. Both fixed: the guard is 16 MiB (large page recovered; counts now 19,946 details / 19,078 guides / 54 unavailable), and `--limit` never publishes. Final verify rerun after fixes is recorded in the last ledger row.
+
+## GitHub Pages deployment
+
+1. **Make the app base-aware.** `vite.config.ts` accepts `VITE_BASE_PATH`; `src/lib/app-base.ts` derives the router basename, catalog/guide asset URLs, and fatal-error redirect from Vite's `BASE_URL`.
+   - Check: `VITE_BASE_PATH=/skill-atlas/ npm run build` produces `/skill-atlas/assets/...`; local preview at `/skill-atlas/` rendered the 20k catalog, search, guide shards, and direct deep links with every asset under the base.
+   - Status: done.
+2. **Deploy with GitHub Actions.** `.github/workflows/deploy-pages.yml` runs unit tests and the base-path build on Node 24, uploads `dist/`, and deploys to the `github-pages` environment. `scripts/postbuild-pages.mjs` writes the `404.html` SPA fallback and `.nojekyll`, and asserts the JS asset base.
+   - Check: Pages site exists with `build_type: workflow`; push `a7a68ef` triggered workflow run `50473509721`; build and deploy jobs both succeeded.
+   - Status: done.
+3. **Verify live.** Playwright against `https://harshid-lgtm.github.io/skill-atlas/`: 50 rows and `Showing 20,000 of 20,000 skills`; search `vercel react` returned 1,180 matches with `vercel-react-best-practices` first; client-side navigation and a direct deep link both loaded their guides; all 13 asset requests were under `/skill-atlas/`, with no failed requests or unexpected errors.
+   - Status: live at `https://harshid-lgtm.github.io/skill-atlas/`.
